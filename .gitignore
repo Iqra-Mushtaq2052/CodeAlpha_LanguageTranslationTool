@@ -1,0 +1,16 @@
+# Python system files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Application local files
+temp/
+theme_preference.txt
+translation_history.json
+
+# IDE / System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
